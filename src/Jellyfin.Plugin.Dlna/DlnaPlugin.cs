@@ -30,10 +30,13 @@ public class DlnaPlugin : BasePlugin<DlnaPluginConfiguration>, IHasWebPages
     }
 
     /// <inheritdoc />
-    public override Guid Id => new("33EBA9CD-7DA1-4720-967F-DD7DAE7B74A1");
+    public override Guid Id => new("2A19E874-AE4B-44F5-A0DC-F5FD4600F413");
 
     /// <inheritdoc />
-    public override string Name => "DLNA";
+    public override string Name => "DLNA (Bananz0)";
+
+    /// <inheritdoc />
+    public override string ConfigurationFileName => "Jellyfin.Plugin.Dlna.xml";
 
     /// <inheritdoc />
     public override string Description => "Use Jellyfin as a DLNA server.";

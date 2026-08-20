@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "2a19e874-ae4b-44f5-a0dc-f5fd4600f413",
+    "name": "DLNA (Bananz0)",
+    "description": "Use Jellyfin as a DLNA server with Jellyfin 12 profile compatibility.",
+    "overview": "Maintained Jellyfin 12 DLNA fork",
+    "owner": "Bananz0",
+    "category": "General",
+    "versions": [
+      {
+        "version": "12.0.0.1",
+        "changelog": "Fix Jellyfin 12 nullable DLNA profile XML serialization and pin the RC4 ABI.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Bananz0/jellyfin-plugin-dlna/releases/download/12.0.0.1/dlna_12.0.0.1.zip",
+        "checksum": "a80ca66510f6e9a6f8920261f0f81eb5",
+        "timestamp": "2026-08-21T00:00:00Z"
+      }
+    ]
+  }
+]

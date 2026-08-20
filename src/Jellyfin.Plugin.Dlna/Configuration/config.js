@@ -1,5 +1,5 @@
 const DlnaConfigurationPage = {
-    pluginUniqueId: '33EBA9CD-7DA1-4720-967F-DD7DAE7B74A1',
+    pluginUniqueId: '2A19E874-AE4B-44F5-A0DC-F5FD4600F413',
     defaultDiscoveryInterval: 60,
     defaultAliveInterval: 100,
     loadConfiguration: function (page) {
