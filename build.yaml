@@ -1,10 +1,10 @@
-name: "DLNA"
-guid: "33EBA9CD-7DA1-4720-967F-DD7DAE7B74A1"
+name: "DLNA (Bananz0)"
+guid: "2A19E874-AE4B-44F5-A0DC-F5FD4600F413"
 imageUrl: ""
-version: 10
+version: 12.0.0.1
 targetAbi: "12.0.0.0"
 framework: "net9.0"
-owner: "jellyfin"
+owner: "Bananz0"
 overview: "DLNA Service"
 description: >
   Adds DLNA capability to Jellyfin
@@ -16,5 +16,5 @@ artifacts:
   - "Jellyfin.Plugin.Dlna.Playback.dll"
   - "Rssdp.dll"
 changelog: |-
-  - Encode header values (#174) @crobibero
-  - Avoid invalid PlayCommand start index (#175) @crobibero
+  - Fix Jellyfin 12 nullable DLNA profile XML serialization
+  - Pin Jellyfin packages to 12.0 RC4

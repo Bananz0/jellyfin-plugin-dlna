@@ -31,7 +31,6 @@ namespace Jellyfin.Plugin.Dlna;
 public class DlnaManager : IDlnaManager
 {
     private readonly IApplicationPaths _appPaths;
-    private readonly IXmlSerializer _xmlSerializer;
     private readonly IFileSystem _fileSystem;
     private readonly ILogger<DlnaManager> _logger;
     private readonly IServerApplicationHost _appHost;
@@ -56,7 +55,7 @@ public class DlnaManager : IDlnaManager
         ILoggerFactory loggerFactory,
         IServerApplicationHost appHost)
     {
-        _xmlSerializer = xmlSerializer;
+        ArgumentNullException.ThrowIfNull(xmlSerializer);
         _fileSystem = fileSystem;
         _appPaths = appPaths;
         _logger = loggerFactory.CreateLogger<DlnaManager>();
@@ -279,7 +278,7 @@ public class DlnaManager : IDlnaManager
 
             try
             {
-                var tempProfile = (DlnaDeviceProfile)_xmlSerializer.DeserializeFromFile(typeof(DlnaDeviceProfile), path);
+                var tempProfile = DlnaProfileXmlSerializer.DeserializeFromFile(path);
                 var profile = ReserializeProfile(tempProfile);
 
                 profile.Id = path.ToLowerInvariant().GetMD5();
@@ -455,7 +454,7 @@ public class DlnaManager : IDlnaManager
 
     internal void SerializeToXml(DeviceProfile profile, string path)
     {
-        _xmlSerializer.SerializeToFile(profile, path);
+        DlnaProfileXmlSerializer.SerializeToFile(profile, path);
     }
 
     /// <summary>
